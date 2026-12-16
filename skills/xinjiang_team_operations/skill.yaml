@@ -1,0 +1,26 @@
+name: xinjiang_team_operations
+title: Xinjiang team operations
+description: Run a Xinjiang tour group's paperwork from itinerary to settlement on the user's own templates, preserving layout and never guessing a number.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - db3466c6
+  - 3abebf74
+  - 9def3db7
+  - a9a9ba9c
+  - ~/workspace/team-ops/团队操作流程.md
+  - ~/workspace/team-ops/templates/INDEX.md
+  - ~/workspace/settlement-template/结算单填写规范-2026-11-06.md
+  - workspace/your_files/北疆环线12天-印象大喀.docx
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: objective_success_rate for team-operations objectives over the 14-day window stays at or above its pre-install baseline, and no run in the window repeats the whole-block retyping layout failure or fills an unclear amount without a checklist item
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-11-06 the first template edit (db3466c6) added Tianchi and Turpan as Urumqi return days and retyped navigation rows as plain text, losing bus icons, spaced place names and red mileage. The user called the layout messy (3abebf74) and rejected the route, then showed the correct ring re-route without backtracking. The v3 delivery followed the whole-block transplant method recorded in ~/workspace/team-ops/templates/INDEX.md. The same day the settlement format was learned from sample YHWH398 with the never-guess rule in ~/workspace/settlement-template/结算单填写规范-2026-11-06.md, and the user settled direct native-format generation over a VM WPS install (a9a9ba9c). No managed skill covers this production line (0 active learned skills), the generic documents skill does not teach whole-block transplant or the six-step master-record flow, and the method now lives only in workspace files and memory, so it is not discoverable. The 95 terminal failures in chunk 2 carry only tool names and call ids with no error detail or clustering, and the deterministic handoff-suppression hypotheses show no user-facing harm in the packet, so neither supports a proposal.
+  review_after: 2026-11-20T18:30:20.476045+00:00
+  reviewed_at: 2026-11-06T18:30:20.476045+00:00
+  run_id: sirun_87b682f9c6fe4333850c2b9463d141e5

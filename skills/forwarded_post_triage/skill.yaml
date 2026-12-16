@@ -1,0 +1,35 @@
+name: forwarded_post_triage
+title: Triage a forwarded post before acting on it
+description: Read a forwarded post in full, verify its claims and links, judge both its content and its transferable method and any forwarded project by money first with one locked judgment that explains the underlying logic.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d7467dc8-8b02-4921-bd05-6fba6f20f920
+  - message:f9978423-c2d9-473b-8657-c8ac1e8849cd
+  - message:fc3cc12a-9769-474f-a029-24a3991c094f
+  - message:assistant-msg-22959c73-a868-40ee-04be-fb92156bc258
+  - message:assistant-msg-aea3a682-e33e-04f0-be5d-3a85deb8bb31
+  - message:assistant-msg-9722bd07-ce22-92e1-8cff-cf015f9171f1
+  - message:2bd931cc-c8b2-4012-9418-ee68485687f9
+  - message:assistant-msg-01a275aa-4eea-7f3c-9e8d-dbfb73ebba46
+  - message:40bdff94-893f-4efc-a324-0fad60c2877e
+  - message:assistant-msg-4aa89125-552a-3ce7-e903-c82e3b8cdbd1
+  - message:assistant-msg-dc7c50af-7681-e021-cf18-0fedf3b1dc0d
+  - message:bd6aa013-1fa6-448d-aca2-2ecb2f122b6d
+  - message:assistant-msg-01a27736-4a82-768e-a2c7-39f6e01e317e
+  - message:9c8c2d7e-976d-4181-a32c-d77f0346fde1
+  - message:assistant-msg-01a27737-5e8a-7179-9748-5a500f7e33bd
+  - message:26274e5c-70e6-4934-9a39-4b477478661d
+  - message:e878139a-3b33-472c-9162-8f6be723f6bb
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: objective_success_rate for forwarded post triage objectives over the 30 day window stays at or above its pre-install baseline and no run in the window dismisses a post on content alone without a method read, gives a two-line verdict as the finished judgment on a method list or tool review, recommends an install before license and script review, repeats an author income claim as verified, or pre-boxes a forwarded project into tourism or traffic or investment instead of judging it money first
+    window_days: 30
+  rationale: 'On 2026-12-14 the user forwarded about thirty X posts in one evening and the agent answered each with a two-line content verdict. The user corrected the pattern three times in that window. He defined the detail rule after calling the short answers unfamiliar (message:d7467dc8-8b02-4921-bd05-6fba6f20f920, message:f9978423-c2d9-473b-8657-c8ac1e8849cd), he asked for every method in a money-making list to be tried and then needed a full per-method file after a three-line summary (message:fc3cc12a-9769-474f-a029-24a3991c094f, message:assistant-msg-22959c73-a868-40ee-04be-fb92156bc258), and he corrected a dismissal of an invite code venue post with the instruction to judge the method and not only the content (message:assistant-msg-9722bd07-ce22-92e1-8cff-cf015f9171f1, message:2bd931cc-c8b2-4012-9418-ee68485687f9), after which a full mechanism analysis produced a transferable tour draft (message:assistant-msg-01a275aa-4eea-7f3c-9e8d-dbfb73ebba46). The agent itself admitted the thirty two-line replies that night (message:assistant-msg-aea3a682-e33e-04f0-be5d-3a85deb8bb31). The same evening a video skill was correctly reviewed for license and script behavior before an agreed install, while a large unreviewed editor was correctly stopped at a risk check (message:40bdff94-893f-4efc-a324-0fad60c2877e, message:assistant-msg-4aa89125-552a-3ce7-e903-c82e3b8cdbd1, message:assistant-msg-dc7c50af-7681-e021-cf18-0fedf3b1dc0d), so the review before install rule is codified with the triage method. Skill search found only social_publishing and social_content_performance, which cover writing for accounts the user manages and do not cover reading a third party post, verifying its claims and links, transferring its mechanism, or batching a flood of posts. Other candidates were rejected for this run. The what-went-wrong file is empty in this window, the evening policy miss was already written into the morning brief task the same session, and the literal portrait image was a single interpretation miss now covered by the locked judgment and full logic rule in this skill rather than a separate skill. Update on 2026-12-15: the user widened project scope in plain words and corrected the agent twice in one window, first saying to do whichever project makes money without limiting work to tourism and investment (message:bd6aa013-1fa6-448d-aca2-2ecb2f122b6d) and then correcting a reply that boxed the work into four existing circulation lines (message:assistant-msg-01a27736-4a82-768e-a2c7-39f6e01e317e, message:9c8c2d7e-976d-4181-a32c-d77f0346fde1), after which the agent admitted it had still boxed the scope (message:assistant-msg-01a27737-5e8a-7179-9748-5a500f7e33bd). The same window added the user views that platforms sell shovels and that a money making method loses its edge when shared (message:26274e5c-70e6-4934-9a39-4b477478661d) and that self media with no fans should borrow current buzz or build a venue before publishing dry guide content (message:e878139a-3b33-472c-9162-8f6be723f6bb). This update adds a money first section with no preset track and keeps the duplicate tool drop separate from a new project line.'
+  needs_review: false
+  review_after: 2027-01-14T06:28:07+00:00
+  reviewed_at: 2026-12-15T06:28:07+00:00
+  run_id: sirun_ebb85da954e8029d

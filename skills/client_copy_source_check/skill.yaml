@@ -1,0 +1,22 @@
+name: client_copy_source_check
+title: Check the source before client copy
+description: Verify the publication date and season of an announcement before drafting client-facing copy from it, so last year's figures never go out as this year's.
+category: Communication
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-4eb155d5-4d9a-dc61-14e7-53cbef82e053
+  - message:assistant-msg-36739e55-0fe1-5ab9-230b-9176f84b22a4
+  - message:assistant-msg-24e08042-6580-f721-c409-5f96c871c17f
+  - message:assistant-msg-2d8fd587-7582-6857-33c3-cfaf3dd225b3
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: objective_success_rate for client-copy objectives over the 30 day window stays at or above its pre-install baseline and no run in the window sends client-facing copy carrying figures from a wrong-year or undated source
+    window_days: 30
+  rationale: On 2026-11-14 the agent sent client-forwardable snow-voucher copy treating 2025 figures as this year's, then found the same morning that the Xinhua original was dated 2025-11-07. The agent had warned correctly on 2026-11-08 and flipped that warning on a fresh undated hit, and whether the wrong version reached any client is still unanswered. No discoverable skill covers checking a source's publication date and season before drafting client copy. The new skill gates client copy on the dated original, separates confirmed facts from pattern inference, and quarantines a wrong version while chasing its distribution.
+  needs_review: false
+  review_after: 2026-12-16T05:36:39.638254+00:00
+  reviewed_at: 2026-11-16T05:36:39.638254+00:00
+  run_id: sirun_d212de92a6684fcda7119e18f0ad2a6a

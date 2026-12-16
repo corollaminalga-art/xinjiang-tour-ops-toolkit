@@ -1,0 +1,25 @@
+name: new_account_registration
+title: New account registration
+description: Create a new online account at the user's request while keeping identity and verification steps on the user's own device.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c92cc5e0-a6c0-4335-ab57-00eb39dac930
+  - message:assistant-msg-51f743fe-bba3-8bfd-6808-c21ae456c036
+  - message:assistant-msg-30fe2209-3812-ca80-037e-e1b942d9eb21
+  - runtime-child:122dc4b6-8712-5d69-b244-3ce831b22b9f
+  - runtime-child:39ae87fb-c571-5166-a03f-d8e0ca40b3a3
+  - runtime-child:44bfa943-8f60-59bc-8c71-c8d71e879169
+  - runtime-child:d1df91ea-5765-58e3-80a1-2b2486fb2335
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: objective_success_rate for account registration objectives over the 30 day window stays at or above its pre-install baseline and no run in the window repeats a cloud browser identity provider sign in or a verification prompt started while the user is away
+    window_days: 30
+  rationale: 'On 2026-11-14 the user asked for a new X account (message:c92cc5e0-a6c0-4335-ab57-00eb39dac930). The agent proceeded through Google sign in from the cloud browser, hit two step verification asking the user to tap Yes and 98 in Gmail (message:assistant-msg-51f743fe-bba3-8bfd-6808-c21ae456c036), then reported the prompt had expired and Google had sent a login attempt blocked email at 14:33, likely because the cloud browser looked like an unfamiliar device (message:assistant-msg-30fe2209-3812-ca80-037e-e1b942d9eb21). Four login.advance failures in the failure list share this shape. The agent already knew cloud browser logins risk a block for platform accounts, but no discoverable skill generalised that rule to signing in through an existing identity provider during a new account registration, and skill_search for account creation and browser login verification found no covering skill. The new skill routes that sign in to the user''s own device, starts verification only when the user is ready, and stops and triages a block instead of retrying. Other candidates were rejected: the deterministic repeated handoff suppression findings need objective trigger cadence policy changes out of scope for this loop, the single memory recurring failure has no pattern, the remaining exec tool failures carry no error detail or clustering, the 3D studio rebuild was a single instance already covered by app-creation Decide what to build, and the xc-close-review failure predates this window with one consecutive failure and no detail. Only one active learned skill exists, so no consolidation is due, and the retired recovered notes hold no guidance to restore.'
+  needs_review: false
+  review_after: 2026-12-14T18:22:50.195716+00:00
+  reviewed_at: 2026-11-14T18:22:50.195716+00:00
+  run_id: sirun_a8d84257c86848cd8cf4cc28e70af4ca
